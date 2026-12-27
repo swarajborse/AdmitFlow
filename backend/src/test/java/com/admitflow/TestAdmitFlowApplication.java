@@ -1,0 +1,12 @@
+package com.admitflow;
+
+import org.springframework.boot.SpringApplication;
+
+public class TestAdmitFlowApplication {
+
+    public static void main(String[] args) {
+        SpringApplication.from(AdmitFlowApplication::main)
+                .with(TestcontainersConfiguration.class)
+                .run(args);
+    }
+}

@@ -1,0 +1,5 @@
+-- AdmitFlow initial migration.
+-- Intentionally empty of domain tables on day one: add real schema as
+-- V2__, V3__, ... (Flyway migrations are immutable once applied anywhere).
+-- This migration proves Flyway + PostgreSQL wiring in local dev and in
+-- Testcontainers-based tests.
